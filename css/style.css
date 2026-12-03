@@ -74,7 +74,7 @@ html:not(.js) .loader, .is-ready .loader { display: none; }
 .nav__links a::after { content: ""; position: absolute; inset: auto 0 0; height: 1px; background: var(--terra-2); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease); }
 .nav__links a:hover { color: var(--bone); }
 .nav__links a:hover::after { transform: scaleX(1); transform-origin: right; }
-.nav__cta { display: inline-flex; align-items: center; height: 44px; padding-inline: 1.25rem; border: 1px solid var(--line); border-radius: 999px; font-weight: 600; font-size: .9rem; direction: ltr; transition: background .3s, border-color .3s, color .3s; }
+.nav__cta { display: inline-flex; align-items: center; height: 44px; padding-inline: 1.25rem; border: 1px solid var(--line); border-radius: 999px; font-weight: 600; font-size: .9rem; transition: background .3s, border-color .3s, color .3s; }
 .nav__cta:hover { background: var(--bone); color: var(--bg); border-color: var(--bone); }
 .nav__burger { display: none; width: 44px; height: 44px; margin-inline-start: auto; position: relative; }
 .nav__burger i { position: absolute; inset-inline: 10px; height: 1.5px; background: var(--bone); transition: transform .4s var(--ease), top .4s var(--ease); }
@@ -213,7 +213,7 @@ html:not(.js) .loader, .is-ready .loader { display: none; }
 .hours tr.is-today th, .hours tr.is-today td { color: var(--terra-2); }
 .visit__map { margin-block: 3rem; aspect-ratio: 21 / 8; overflow: hidden; border-radius: 3px; border: 1px solid var(--line); }
 .visit__map iframe { width: 100%; height: 100%; border: 0; filter: grayscale(1) invert(.92) contrast(.9) sepia(.15); }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding-inline: 2rem; border-radius: 999px; background: var(--terra); color: var(--bone); font-weight: 700; transition: background .3s; }
+.btn { display: flex; width: fit-content; margin-inline: auto; align-items: center; justify-content: center; min-height: 56px; padding-inline: 2rem; border-radius: 999px; background: var(--terra); color: var(--bone); font-weight: 700; transition: background .3s; }
 .btn:hover { background: var(--terra-2); }
 
 /* footer */
